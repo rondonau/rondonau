@@ -56,7 +56,7 @@ Currently focused on expanding my expertise in cloud computing, system design, m
 
 ### 📫 Let's Connect
 
-- LinkedIn: [Your LinkedIn URL](https://linkedin.com/in/bruno-rondon-da-silva/)
+- LinkedIn: [My Linkedin (Click Here)](https://linkedin.com/in/bruno-rondon-da-silva/)
 - Email: bruno.engmeca@gmail.com
 
 ---
